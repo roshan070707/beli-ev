@@ -232,7 +232,7 @@ export default function Hero() {
         </div>
 
         {/* Right */}
-        <div className="col-span-7 flex flex-col items-center justify-center relative select-none min-h-[600px] pl-8">
+        <div className="col-span-7 flex flex-col items-center justify-center relative select-none min-h-[600px] pl-8 pt-28">
           <div className="absolute inset-0 flex items-center justify-center pointer-events-none z-0">
             <div className="w-[850px] h-[850px] rounded-full bg-[radial-gradient(circle_at_center,rgba(253,224,71,0.14)_0%,transparent_70%)] translate-x-[15%] translate-y-[10%]" />
           </div>
@@ -244,7 +244,7 @@ export default function Hero() {
             className="relative w-full h-auto flex items-center justify-center z-10"
           >
             <div className="w-full animate-float">
-              <div className="w-full scale-[1.65] xl:scale-[1.75] origin-bottom-right translate-x-[12%] translate-y-[8%]">
+              <div className="w-full scale-[1.65] xl:scale-[1.75] origin-bottom-right translate-x-[12%] translate-y-[24%]">
                 <motion.img
                   src={scooterHeroImg}
                   alt="Zoomie Electric Scooter"
