@@ -48,7 +48,7 @@ export default function About() {
             </motion.span>
             <motion.h2 
               variants={itemVariants}
-              className="text-2xl sm:text-3xl sm:text-4xl font-display font-semibold uppercase tracking-[0.06em] text-white leading-tight"
+              className="text-2xl sm:text-4xl font-display font-semibold uppercase tracking-[0.06em] text-white leading-tight"
             >
               REDEFINING <br />
               ELECTRIC COMMUTES

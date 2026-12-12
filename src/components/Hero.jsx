@@ -112,7 +112,7 @@ export default function Hero() {
         >
           <button
             onClick={() => scrollTo('fleet')}
-            className="w-full h-13 py-3.5 flex items-center justify-center gap-2 border border-gold text-gold bg-gold/5 hover:bg-gold hover:text-black font-bold uppercase tracking-wider text-[12px] rounded-xl transition-all duration-300 active:scale-95"
+            className="w-full h-[52px] py-3.5 flex items-center justify-center gap-2 border border-gold text-gold bg-gold/5 hover:bg-gold hover:text-black font-bold uppercase tracking-wider text-[12px] rounded-xl transition-all duration-300 active:scale-95"
           >
             Explore Vehicles
             <ArrowRight className="h-4 w-4 stroke-[2.5px]" />
@@ -121,7 +121,7 @@ export default function Hero() {
             href="https://wa.me/917990617281"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full h-13 py-3.5 flex items-center justify-center gap-2 bg-gold text-black font-bold uppercase tracking-wider text-[12px] rounded-xl transition-all duration-300 active:scale-95 shadow-[0_0_20px_rgba(255,215,0,0.2)]"
+            className="w-full h-[52px] py-3.5 flex items-center justify-center gap-2 bg-gold text-black font-bold uppercase tracking-wider text-[12px] rounded-xl transition-all duration-300 active:scale-95 shadow-[0_0_20px_rgba(255,215,0,0.2)]"
           >
             <MessageCircle className="h-4 w-4" />
             WhatsApp Us
@@ -243,13 +243,17 @@ export default function Hero() {
             transition={{ duration: 1.2, delay: 0.15 }}
             className="relative w-full h-auto flex items-center justify-center z-10"
           >
-            <motion.img
-              src={scooterHeroImg}
-              alt="Zoomie Electric Scooter"
-              whileHover={{ y: -8, scale: 1.015 }}
-              transition={{ duration: 0.5 }}
-              className="w-full h-auto object-contain animate-float scale-[1.65] xl:scale-[1.75] origin-bottom-right translate-x-[12%] translate-y-[8%]"
-            />
+            <div className="w-full animate-float">
+              <div className="w-full scale-[1.65] xl:scale-[1.75] origin-bottom-right translate-x-[12%] translate-y-[8%]">
+                <motion.img
+                  src={scooterHeroImg}
+                  alt="Zoomie Electric Scooter"
+                  whileHover={{ y: -8, scale: 1.015 }}
+                  transition={{ duration: 0.5 }}
+                  className="w-full h-auto object-contain"
+                />
+              </div>
+            </div>
             <div className="absolute bottom-[15%] left-[15%] right-[-15%] h-[30px] bg-gradient-to-r from-transparent via-gold/15 to-transparent blur-[18px] rounded-full opacity-50 scale-125 translate-x-[12%] translate-y-[8%] pointer-events-none" />
             <div className="absolute bottom-[16%] left-[25%] right-[5%] h-[15px] bg-black blur-[10px] rounded-full opacity-90 scale-125 translate-x-[12%] translate-y-[8%] pointer-events-none" />
           </motion.div>

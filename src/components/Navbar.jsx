@@ -39,7 +39,7 @@ export default function Navbar() {
       }
 
       // Track active section on scroll
-      const sections = ['home', 'about', 'services', 'contact'];
+      const sections = ['home', 'about', 'fleet', 'services', 'contact'];
       const scrollPosition = window.scrollY + 200;
 
       for (const section of sections) {
@@ -62,6 +62,7 @@ export default function Navbar() {
   const navLinks = [
     { name: 'Home', id: 'home' },
     { name: 'About', id: 'about' },
+    { name: 'Fleet', id: 'fleet' },
     { name: 'Services', id: 'services' },
     { name: 'Contact', id: 'contact' },
   ];

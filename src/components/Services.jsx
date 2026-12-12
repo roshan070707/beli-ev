@@ -169,14 +169,16 @@ function AnimatedCounter({ target, suffix }) {
 /* ─────────────────────────── FLOATING PARTICLES ────────────────────────── */
 
 function Particles() {
-  const particles = Array.from({ length: 18 }, (_, i) => ({
-    id: i,
-    x: Math.random() * 100,
-    y: Math.random() * 100,
-    size: Math.random() * 3 + 1,
-    duration: Math.random() * 10 + 8,
-    delay: Math.random() * 5,
-  }));
+  const [particles] = useState(() =>
+    Array.from({ length: 18 }, (_, i) => ({
+      id: i,
+      x: Math.random() * 100,
+      y: Math.random() * 100,
+      size: Math.random() * 3 + 1,
+      duration: Math.random() * 10 + 8,
+      delay: Math.random() * 5,
+    }))
+  );
 
   return (
     <div className="absolute inset-0 overflow-hidden pointer-events-none select-none">
@@ -648,14 +650,14 @@ export default function Services() {
               href={waLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2.5 h-13 py-3.5 px-10 rounded-full bg-gold text-black font-bold uppercase tracking-widest text-[12px] hover:bg-yellow-300 transition-all duration-300 shadow-[0_0_36px_rgba(255,215,0,0.35)] hover:shadow-[0_0_50px_rgba(255,215,0,0.5)] active:scale-[0.98]"
+              className="inline-flex items-center justify-center gap-2.5 h-[52px] py-3.5 px-10 rounded-full bg-gold text-black font-bold uppercase tracking-widest text-[12px] hover:bg-yellow-300 transition-all duration-300 shadow-[0_0_36px_rgba(255,215,0,0.35)] hover:shadow-[0_0_50px_rgba(255,215,0,0.5)] active:scale-[0.98]"
             >
               <MessageCircle className="h-4 w-4 flex-shrink-0" />
               WhatsApp Now
             </a>
             <a
               href="tel:+917990617281"
-              className="inline-flex items-center justify-center gap-2.5 h-13 py-3.5 px-10 rounded-full border-2 border-gold/40 bg-gold/[0.04] text-gold hover:bg-gold hover:text-black hover:border-gold font-bold uppercase tracking-widest text-[12px] transition-all duration-300 active:scale-[0.98]"
+              className="inline-flex items-center justify-center gap-2.5 h-[52px] py-3.5 px-10 rounded-full border-2 border-gold/40 bg-gold/[0.04] text-gold hover:bg-gold hover:text-black hover:border-gold font-bold uppercase tracking-widest text-[12px] transition-all duration-300 active:scale-[0.98]"
             >
               <Phone className="h-4 w-4 flex-shrink-0" />
               Call Now
